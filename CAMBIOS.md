@@ -9,8 +9,7 @@
 ![image](https://github.com/user-attachments/assets/20cecbc7-9e99-4c61-9bff-f9e0bc07186d)
 
 
-## 2. Se corrigió (aunque no se si este bien) el error de mas de 15 caracteres y tambien los borra si son mas
-Además se añadio el VALIDAR FECHA con el uso de la librería calendar
+## 2. Se corrigió (aunque no se si este bien) el error de mas de 15 caracteres y tambien los borra si son mas. Además se añadio el VALIDAR FECHA con el uso de la librería calendar
 
 ### **Codigo Original:**
 ![image](https://github.com/user-attachments/assets/984cf4f5-e320-4677-b627-132844b3cff4)
