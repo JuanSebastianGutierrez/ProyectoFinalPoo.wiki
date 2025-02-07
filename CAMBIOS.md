@@ -1,4 +1,4 @@
-###(Estos arreglos fueron hechos con ayuda de ChatGPT , si ven que aun esta mal o hay algo que corregir porfavor hacerlo y ponerlo aqui)
+### Cambios: (Estos arreglos fueron hechos con ayuda de ChatGPT , si ven que aun esta mal o hay algo que corregir porfavor hacerlo y ponerlo aqui)
 
 ## 1.  Se arreglo/añadio el cambio de color al pasar por los botones
 
